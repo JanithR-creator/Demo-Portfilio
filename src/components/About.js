@@ -7,7 +7,7 @@ function About() {
             <div className='w-full h-auto lg:flex'>
                 <div className='lg:w-1/2 h-auto py-2'>
                     <p className='mb-5 text-20'>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-                        pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
+                        pariatur. Excepteur sint occarhfjhmfj,fjecat cupidatat non proident, sunt in culpa qui officia deserunt
                         mollit anim id est laborum.
                     </p>
                     <p className='mb-5 text-20'>
